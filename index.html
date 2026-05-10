@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temporizador</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+ <div class="container">
+    <h1 class="heading">Calculadora de masa corporal</h1>
+     <label for="number">Tu alto en (cm)</label>
+    <input type="number" name="number" id="alto" 
+    value="180" placeholder="Ingresa tu altura">
+
+     <label for="number">Tu peso en (kg)</label>
+    <input type="number" name="peso" id="peso" value="80" placeholder="Ingresa tu peso">
+
+    <button type="submit" class="btn" id="btn">Calcular BMI</button>
+
+    <input type="text" name="salida" id="salida" disabled>
+
+    <h4 class="info-text">Condicion de peso: <span id="condicionPeso"></span></h4>
+
+ </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
